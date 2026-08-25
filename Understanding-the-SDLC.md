@@ -1,51 +1,148 @@
 # Understanding the SDLC
 
-This repository uses a simple development sequence:
+IT 140 uses a simplified Software Development Life Cycle (SDLC):
 
 > **Analyze → Design → Construct → Test**
 
-The Module Four assignment grades the **Design** artifact, but the later phases show what the pseudocode is preparing you to do.
+Module Four exposes all four phases, but only the **Design** artifact is graded.
 
-## Analyze
+The required assignment path is:
 
-Analyze means determining **what the program must do** before deciding how to express the solution.
+> **Analyze → Design → Submit**
 
-For the higher/lower game, analysis includes identifying:
+Construct and Test are optional practice after the graded pseudocode is complete.
 
-- Inputs
-- Validation rules
-- The randomly selected value
-- Decision outcomes
-- Repeated behavior
-- Output
-- Stopping conditions
+## Analyze — What Must the Program Do?
 
-The assignment Guidelines and Rubric is the official source. The Sample Output demonstrates expected behavior, and the SRS reorganizes the requirements for easier reference.
+Analyze focuses on **requirements**, not implementation.
 
-## Design
+For the Higher/Lower Game, this means understanding behaviors such as:
 
-Design means deciding **how the solution will work** before writing executable code.
+- obtaining lower and upper bounds;
+- validating the relationship between those bounds;
+- generating the target number;
+- obtaining and validating guesses;
+- distinguishing too-low, too-high, and correct guesses; and
+- continuing until the correct guess.
 
-In Module Four, the graded design artifact is:
+The official Guidelines and Rubric is the authority. The repository SRS reorganizes those requirements so you can review them systematically.
 
-- Pseudocode
+### Analyze Is Not Design
 
-Your pseudocode must be detailed enough to represent the complete required program flow, including validation, decision branching, and loops.
+During Analyze, avoid jumping immediately to finished pseudocode or Python.
 
-## Construct
+First be able to explain:
 
-Construct means translating the design into executable Python code.
+- what information is needed;
+- what makes input valid;
+- what decisions the program must make;
+- what work repeats; and
+- what causes repetition to stop.
 
-Construction is optional practice for this assignment. If you choose to complete it, use your pseudocode as the plan rather than redesigning the program while you code.
+## Design — How Should the Solution Work?
 
-## Test
+Design turns requirements into a planned algorithm.
 
-Test means checking whether the constructed program behaves as the requirements and design say it should.
+In Module Four, the graded design is:
 
-Testing is also optional practice in Module Four. Because the game contains branching, validation, and loops, one successful run cannot exercise every path.
+- `design/hilow_game.pseudo`
 
-## Why Keep the Full SDLC Here?
+Pseudocode should be detailed enough that another programmer could follow the logic, while remaining independent of exact Python syntax.
 
-The graded assignment focuses on pseudocode, but seeing the later phases helps show why design matters. A useful design should be clear enough to guide construction and specific enough that its behavior can be checked with test scenarios.
+A strong design makes clear:
 
-Loops make this connection especially important. A loop that does not clearly move toward a stopping condition can become an infinite loop when implemented.
+- sequence;
+- input and output;
+- validation;
+- decision branching;
+- loops; and
+- stopping conditions.
+
+### Design Can Be Tested Before Code Exists
+
+You can trace a scenario through pseudocode by hand.
+
+For example:
+
+1. choose a behavior from the SRS verification table;
+2. follow the pseudocode one statement at a time;
+3. note each decision and loop condition; and
+4. confirm that the required result or next action occurs.
+
+This is **design verification**. It can reveal logic problems before you debug Python syntax.
+
+## Construct — Turn the Design Into Code
+
+Construct translates a design into executable code.
+
+For Module Four, this phase is optional. If you choose to complete it:
+
+1. finish the graded pseudocode first;
+2. open it beside `src/hilow_game.py`;
+3. translate one design step at a time; and
+4. run after small changes.
+
+A key principle is:
+
+> **The code should implement the design, not replace it.**
+
+If coding reveals that the pseudocode is incomplete, return to Design and correct the graded design first.
+
+## Test — Does the Program Behave as Intended?
+
+Testing compares actual behavior with expected behavior.
+
+For the optional Higher/Lower Game implementation, useful checks include:
+
+- valid and invalid bounds;
+- guesses outside the selected range;
+- too-low and too-high valid guesses;
+- a correct guess; and
+- several guesses before success.
+
+Testing is iterative:
+
+> **Test → Find a problem → Correct → Retest**
+
+## Moving Backward Is Normal
+
+Software development is not always one-way.
+
+You may discover during:
+
+- **Design** that a requirement was misunderstood → return to Analyze.
+- **Construct** that the design is incomplete → return to Design.
+- **Test** that code and design disagree → correct the appropriate earlier artifact.
+
+Returning to an earlier phase is part of incremental development.
+
+## Requirements Traceability
+
+**Traceability** means connecting a requirement to the artifact that addresses it.
+
+A simple Module Four trace might look like:
+
+> Assignment requirement → SRS requirement → pseudocode step/branch/loop → optional Python code → optional test behavior
+
+You do not need an enterprise traceability system. The SRS, SDD, and SDW simply introduce the habit of checking that requirements do not disappear as work moves forward.
+
+## Why the SDW Exists
+
+The optional Software Development Worksheet helps you:
+
+- explain requirements in your own words;
+- separate inputs, outputs, validation, decisions, and loops;
+- identify stopping conditions;
+- plan before writing detailed pseudocode;
+- map requirements to your design; and
+- trace behavior through the design.
+
+The SDW is not the graded design itself.
+
+## What to Remember
+
+For Module Four:
+
+> **Understand first. Design second. Submit the pseudocode. Code and test only if you want the additional practice.**
+
+Return to [[Home]] or continue to [[Understanding the Assignment Documents]].

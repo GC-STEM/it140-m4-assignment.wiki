@@ -1,69 +1,115 @@
 # Testing and Debugging
 
-Python testing and debugging are optional practice for the Module Four Assignment. The graded deliverable is the pseudocode.
+Testing ideas are useful in Module Four even though Python construction and testing are optional.
 
-If you complete the optional Python program, testing helps you check whether the program actually follows your design.
+You can first **trace the pseudocode by hand**, then use manual and automated tests if you complete the optional Python practice.
 
-## One Run Is Not Enough
+## Design Verification Comes First
 
-The higher/lower game contains:
+Before writing Python, choose a required behavior and trace your pseudocode.
 
-- Input validation
-- Decision branches
-- Loops
-- A random number
+Useful cases include:
 
-A single successful game cannot show that every path works.
+- invalid bounds followed by valid bounds;
+- an out-of-range guess followed by a valid guess;
+- a too-low valid guess;
+- a too-high valid guess; and
+- a correct guess that ends the game.
 
-Use several runs and deliberately choose inputs that exercise different behaviors.
+Follow each statement, branch, and loop literally.
 
-## Start With the Official Sample Scenarios
+If the design does not describe what should happen, correct the pseudocode before coding.
 
-The Higher/Lower Game Sample Output provides useful behavior examples, including:
+## Manual Testing of the Optional Program
 
-- A normal guessing sequence
-- Invalid bounds followed by corrected bounds
-- A guess outside the selected range
-- Too-low and too-high feedback
-- A correct guess
+If you complete `src/hilow_game.py`, run it from the repository root:
 
-Your exact random value may differ during manual testing, so focus on whether the program responds correctly to the values that occur in your run.
+```bash
+python3 src/hilow_game.py
+```
 
-## Use the SRS Acceptance Conditions
+Use several runs because the target number is random.
 
-The repository SRS separates the behavior into scenarios. Use those scenarios as a checklist so you do not test only the easiest path.
+Compare the program with:
 
-## Run the Provided Practice Tests
+1. the official Guidelines and Rubric;
+2. the Higher/Lower Game Sample Output;
+3. the SRS; and
+4. your pseudocode.
 
-From the repository root:
+## Optional Automated Practice Tests
+
+The repository includes `tests/test_hilow_game.py`.
+
+Run:
 
 ```bash
 python3 tests/test_hilow_game.py
 ```
 
-The optional tests control the random number so several behaviors can be repeated consistently. They assume the optional starter's provided `randint` import remains in place.
+The test code uses controlled input and a controlled target number to make selected paths repeatable.
 
-The automated checks are intentionally limited. Passing them does not prove that every assignment requirement is correct.
+You are not expected to understand or modify all of the testing code yet.
 
-## Debugging Is Comparison
+The tests are **optional practice** and are not part of the graded Module Four submission.
 
-When a test fails, compare three things:
+## What PASS Means
 
-1. Requirement — what should happen?
-2. Pseudocode — what did you design?
-3. Python — what did you implement?
+A passing optional test means the Python implementation satisfied the specific behavior checked by that test.
 
-Find the first place where they disagree. Fix one problem, then test again.
+It does not mean:
 
-If the design is wrong, update the pseudocode first. If the design is correct but the program differs, update the program.
+- the pseudocode automatically earns full rubric credit;
+- every possible behavior was tested; or
+- the assignment was submitted.
 
-## Watch for Infinite Loops
+## When a Test Fails
 
-If a loop does not end when expected, inspect:
+Do not immediately change random code until the test turns green.
 
-- The loop condition
-- The values used by the condition
-- What changes during each repetition
-- Whether valid input or a correct guess can make the condition become false
+Instead compare, in order:
 
-Stop a runaway program from the VS Code terminal with **Ctrl+C**, then inspect the logic before running it again.
+1. **Requirement:** What should happen?
+2. **Pseudocode:** What did you design?
+3. **Python:** What did you implement?
+4. **Observed behavior:** What actually happened?
+
+Find the first disagreement.
+
+## Debug One Problem at a Time
+
+A useful cycle is:
+
+> **Test → Find the first mismatch → Correct → Retest**
+
+If the pseudocode is wrong, revise the graded design first. Then update the optional code to match it.
+
+If the code is wrong but the pseudocode is correct, keep the design and correct the implementation.
+
+## Common Loop Problems
+
+When repeated behavior is wrong, check:
+
+- Is the loop condition the one you intended?
+- Can something inside the loop change the condition?
+- Is new input obtained when the player needs another attempt?
+- Does an incorrect guess continue the game?
+- Does a correct guess allow the guessing loop to stop?
+- Is validation occurring at the right point?
+
+## Do Not Modify Provided Tests to Hide a Problem
+
+The provided tests are course-managed practice tools.
+
+If a test exposes a mismatch, correct the design or optional program as appropriate. Editing the test merely to remove the failure defeats the purpose of testing.
+
+## Assignment Checks vs. Optional Python Tests
+
+These are different tools:
+
+- **Assignment Checks** verify repository integrity and basic completion state of the graded pseudocode.
+- **Optional Python tests** exercise selected behaviors in the optional program.
+
+A student does not need to complete the optional Python program to receive a green Assignment Check.
+
+Return to [[Home]] or continue to [[Git and GitHub During the Assignment]].

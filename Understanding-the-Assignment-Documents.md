@@ -1,100 +1,122 @@
 # Understanding the Assignment Documents
 
-This repository and the course contain several documents because each serves a different purpose in the development process.
+The Module Four repository contains several documents because each serves a different purpose in the development process.
 
-## Assignment Guidelines and Rubric
+Only one file is the graded assignment submission.
 
-The **Module Four Assignment Guidelines and Rubric** in D2L Brightspace is the official source for:
+## Artifact Map
 
-- Assignment requirements
-- Grading criteria
-- Required file format
-- Submission requirements
-- Current AI-use guidance
+| Artifact | Purpose | Student edits? | Submitted? |
+| --- | --- | :---: | :---: |
+| Module Four Guidelines and Rubric | Official assignment requirements and grading criteria | No | No |
+| Higher/Lower Game Sample Output | Official examples of expected behavior | No | No |
+| `analysis/hilow_game_srs.md` | Organizes requirements for analysis | No | No |
+| `hilow_game_sdw.md` | Optional working notes | Yes | No |
+| `design/hilow_game_sdd.md` | Design guidance and traceability | No | No |
+| `design/hilow_game.drawio` | Course-provided reference artifact | No | No |
+| `design/hilow_game.pseudo` | **Graded pseudocode design** | **Yes** | **Yes** |
+| `src/hilow_game.py` | Optional Python construction practice | Optional | No |
+| `tests/test_hilow_game.py` | Optional course-provided practice tests | No | No |
 
-Read it before the repository documents and return to it before submitting.
+## Guidelines and Rubric — The Authority
 
-## Higher/Lower Game Sample Output
+The current Module Four Assignment Guidelines and Rubric in D2L Brightspace is the official source for:
 
-The **Higher/Lower Game Sample Output** in D2L Brightspace shows example program behavior.
+- assignment requirements;
+- grading criteria;
+- submission requirements; and
+- AI-use expectations.
 
-Use it to observe:
+If repository or Wiki wording conflicts with it, follow the current Guidelines and Rubric and contact your instructor when needed.
 
-- The order in which inputs are requested
-- How invalid bounds cause another attempt
-- How the program responds to guesses
-- How guessing repeats
-- What happens when the correct number is guessed
+## Higher/Lower Game Sample Output — Behavior Evidence
 
-The sample document notes that the output messages in your pseudocode may differ slightly. Treat the examples as evidence of required behavior, not as a script that every output sentence must copy exactly.
+The Sample Output shows examples of what a working game does.
 
-## Software Requirements Specification (SRS)
+Use it to ask:
 
-File:
+- what input occurred;
+- what output followed;
+- what decision must have been made;
+- what repeated; and
+- what caused the game to continue or stop.
 
-`analysis/hilow_game_srs.md`
+Sample output is not pseudocode. You should not copy console text and treat it as the algorithm.
 
-The SRS reorganizes the stated problem into requirements and acceptance conditions. It helps answer:
+## SRS — What Must the Solution Do?
 
-> What must the solution do?
+The Software Requirements Specification (SRS) reorganizes the assignment requirements into labeled groups.
 
-Do not edit the provided SRS.
+Use it during Analyze to identify:
 
-## Software Design Document (SDD)
+- functional requirements;
+- design constraints;
+- behavior verification cases; and
+- features that are not required.
 
-File:
+The SRS does not replace the official assignment.
 
-`design/hilow_game_sdd.md`
+## SDW — Working Notes
 
-The SDD explains design goals, loops, branching, and review checks without supplying completed pseudocode. It helps answer:
+The Software Development Worksheet (SDW) is optional student-editable working space.
 
-> What must my design make clear?
+It uses prompts to help you:
 
-Do not edit the provided SDD.
+- describe the problem in your own words;
+- identify inputs and outputs;
+- separate validation from game decisions;
+- identify repeated behavior;
+- plan the algorithm; and
+- trace requirements to the graded pseudocode.
 
-## Software Development Worksheet (SDW)
+The SDW is not submitted unless your instructor specifically requests it.
 
-File:
+## SDD — How to Review the Design
 
-`hilow_game_sdw.md`
+The Software Design Document (SDD) explains design concerns without supplying completed pseudocode.
 
-The SDW is optional working space for brief notes while you move through the SDLC. It is not a graded deliverable.
+It helps you review:
 
-You may edit it.
+- the major solution components;
+- validation;
+- decision branching;
+- loops and stopping conditions; and
+- requirements traceability.
 
-## Pseudocode Template
+The SDD is course-provided reference material. Do not submit it.
 
-File:
+## Draw.io Reference
 
-`design/hilow_game.pseudo`
+`design/hilow_game.drawio` is a course-provided reference artifact.
 
-This is the **graded deliverable**. Replace the `TODO:` prompts with your own pseudocode while keeping the required `.pseudo` file format.
+Module Four does **not** require a flowchart submission. Do not edit the Draw.io file or substitute it for the required pseudocode.
 
-## Optional Python Starter
+## Pseudocode — The Graded Design
 
-File:
+`design/hilow_game.pseudo` is the assignment deliverable.
 
-`src/hilow_game.py`
+The rubric evaluates whether it:
 
-This file supports optional Construct-phase practice. It is not a graded Module Four deliverable.
+- logically outlines the required program;
+- identifies required inputs and outputs; and
+- uses decision branching and loops to control program flow.
 
-## Optional Tests
+This is where your graded design work belongs.
 
-File:
+## Optional Python and Tests
 
-`tests/test_hilow_game.py`
+The optional Python starter lets you practice translating your design into code.
 
-The test script supports optional Test-phase practice. Leave the provided test file unchanged and use it only after completing the optional Python program.
+The optional test file lets you practice checking selected behaviors with controlled input.
 
-## Which Files Should I Change?
+Neither file changes the one-file Module Four submission requirement.
 
-For the graded assignment, change only:
+## A Useful Artifact Chain
 
-- `design/hilow_game.pseudo`
+Think of the documents as a sequence:
 
-You may also change:
+> Guidelines/Rubric + Sample Output → SRS → SDW notes → SDD guidance → **your pseudocode** → optional Python → optional tests
 
-- `hilow_game_sdw.md` for working notes
-- `src/hilow_game.py` for optional practice
+The goal is not to complete every file. The goal is to use the right artifact for the right development task.
 
-Leave the other provided files unchanged unless your instructor directs you otherwise.
+Return to [[Home]] or continue to [[Pseudocode, Loops, and Program Flow|Pseudocode-Loops-and-Program-Flow]].

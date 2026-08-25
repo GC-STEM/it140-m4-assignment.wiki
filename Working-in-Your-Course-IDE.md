@@ -1,43 +1,126 @@
 # Working in Your Course IDE
 
-The IT 140 course IDE includes Visual Studio Code (VS Code) plus extensions and tools for the file types used in this assignment.
+The Module Four Assignment uses several file types in VS Code. Each supports a different part of the workflow.
 
-The **Codio Virtual Desktop (CVD)** is the course reference environment. A supported local course IDE configured through the Module One Setup Tasks can also be used.
+The Codio Virtual Desktop (CVD) is the IT 140 reference environment. A supported local computer configured through the Module One Setup Tasks can also be used.
 
 ## Open the Assignment Folder
 
-Open the repository itself as the VS Code folder:
+Open the repository folder in VS Code:
 
-`~/Repos/it140-m4-assignment`
+```text
+~/Repos/it140-m4-assignment
+```
 
-This makes the repository README, pseudocode, optional source code, and terminal available in one workspace.
+The Explorer should show `it140-m4-assignment` as the top-level folder. Opening the whole repository lets relative links, Git integration, and terminal commands work as intended.
 
-## Markdown Files
+## Markdown Files (`.md`)
 
-README, SRS, SDD, and SDW files use Markdown (`.md`).
+README, SRS, SDD, and SDW files use Markdown.
 
-README, SRS, and SDD files normally open in Markdown Preview because they are reference documents. If you want to inspect the Markdown source, use **Open With** and choose the text editor.
+To read a Markdown file in a formatted view:
 
-The SDW is a working file, so edit its `TODO:` areas directly if you choose to use it.
+1. Right-click the file in the Explorer.
+2. Choose **Open Preview** or **Open Preview to the Side**.
 
-## Pseudocode File
+Opening instructions to the side is useful while working in another file.
 
-Open:
+Most Markdown files are course-provided. `hilow_game_sdw.md` is the optional Markdown file intended for student working notes.
 
-`design/hilow_game.pseudo`
+## Pseudocode File (`.pseudo`)
 
-The course IDE includes pseudocode support for `.pseudo` files. Edit the text directly and use indentation to show nested decisions and loops.
+`design/hilow_game.pseudo` is the **graded Module Four deliverable**.
 
-Keep the graded file in `.pseudo` format. Do not convert it to a Word document, PDF, or Python file unless the current assignment instructions explicitly add that requirement.
+Open it in the regular text editor. Replace the starter TODO prompts with your own design.
 
-## Optional Python File
+Use indentation consistently so a reader can see which statements belong inside decisions and loops.
 
-If you continue into the Construct phase, open:
+A useful workflow is:
 
-`src/hilow_game.py`
+1. open `design/README.md` in Preview to the side;
+2. open `hilow_game.pseudo` in the main editor;
+3. work on one requirement group at a time; and
+4. save frequently.
 
-Use the VS Code integrated terminal to run it. The repository README and Construct README contain the commands.
+## Draw.io File (`.drawio`)
 
-## Save Frequently
+`design/hilow_game.drawio` is course-provided reference material.
 
-VS Code is configured to save files automatically after a short delay, but still build the habit of checking that your file is saved before closing VS Code, committing with Git, or submitting in D2L Brightspace.
+It is **not** a graded Module Four deliverable. Do not edit or submit it unless current course instructions explicitly tell you otherwise.
+
+## VS Code Explorer
+
+The Explorer shows the simplified SDLC folders:
+
+```text
+analysis/
+design/
+src/
+tests/
+```
+
+For the required Module Four assignment, your graded work is in `design/`.
+
+## Source Control
+
+VS Code Source Control provides a graphical way to use Git.
+
+A common save-to-GitHub workflow is:
+
+1. select the **Source Control** icon;
+2. review changed files;
+3. stage only the student files you intended to change;
+4. enter a short commit message;
+5. commit; and
+6. Sync/Push to GitHub.
+
+Before committing, ask:
+
+> "Did I accidentally edit a course-provided file?"
+
+If so, restore it before pushing.
+
+## Integrated Terminal
+
+Use **Terminal > New Terminal** when repository instructions ask you to run a command.
+
+Common uses include:
+
+- checking Git status;
+- committing/pushing work;
+- running the optional Python program; and
+- running the optional test file.
+
+Windows users should use PowerShell or Git Bash rather than Command Prompt when following the repository shell commands.
+
+## Optional Python File (`.py`)
+
+Only edit `src/hilow_game.py` after the graded pseudocode is complete if you choose the optional construction practice.
+
+The starter includes `main()` and a main guard as scaffolding. Functions are taught later in the course; you do not need to master them for this optional exercise.
+
+Run the optional program from the repository root:
+
+```bash
+python3 src/hilow_game.py
+```
+
+## Problems Panel and Error Indicators
+
+During optional Python practice, VS Code may underline syntax problems or show them in the **Problems** panel.
+
+Treat these indicators as clues. Read the message, correct one problem, and run again.
+
+## GitHub Actions Are Separate From VS Code
+
+After a push, GitHub runs Assignment Checks in your personal repository. VS Code does not automatically submit anything to D2L.
+
+Remember:
+
+> **VS Code = development environment**
+>
+> **GitHub = repository and backup**
+>
+> **D2L Brightspace = assignment submission, grading, and instructor feedback**
+
+Return to [[Home]] or continue to [[Testing and Debugging]].
