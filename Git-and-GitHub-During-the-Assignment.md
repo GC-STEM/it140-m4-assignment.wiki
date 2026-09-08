@@ -1,105 +1,103 @@
 # Git and GitHub During the Assignment
 
-Git and GitHub help you save, back up, and recover your Module Four work.
+Git records versions of your assignment files. GitHub stores your personal repository online so you can back up your work and review automated repository feedback.
 
-They are **not** the assignment submission or grading system.
+GitHub is **not** the assignment submission system. Submit graded work in D2L Brightspace according to the current Guidelines and Rubric.
 
-> **GitHub = development and backup**
->
-> **D2L Brightspace = submission, grading, and instructor feedback**
+> Use the top-level README for the exact commands. This page explains the repository model and workflow.
 
-## Work in Your Personal Repository
+Repository README:
 
-After setup, your local folder should be:
+https://github.com/GC-STEM/it140-m4-assignment
 
-```text
-~/Repos/it140-m4-assignment
-```
+## The Three Related Copies
 
-Your GitHub remote should point to the private repository in your own GitHub account, not directly to the public `GC-STEM` template.
+Module Four normally involves three related copies:
 
-Check with:
+1. **Public course repository:** `GC-STEM/it140-m4-assignment`
+2. **Your personal private GitHub repository:** `it140-m4-assignment` in your account
+3. **Your local clone:** normally `~/Repos/it140-m4-assignment`
 
-```bash
-git remote -v
-```
+You edit the **local clone of your personal repository**.
 
-## Save Often
+## Do Not Fork or Use This Template
 
-Save files normally in VS Code while working.
+Do not select GitHub's **Fork** or **Use this template** buttons for this assignment.
 
-Periodically commit and push so GitHub contains a recent backup.
+The root README provides the supported workflow for creating your personal private repository. Using another GitHub path can interfere with later commands, troubleshooting, or automated checks.
 
-You can use VS Code Source Control or the command line.
+## Create the Personal Repository Only Once
 
-From the repository root:
+Create your personal `it140-m4-assignment` repository one time.
 
-```bash
-git status
-git add hilow_game_sdw.md design/hilow_game.pseudo src/hilow_game.py
-git commit -m "Save Module Four assignment progress"
-git push
-```
+When you return later:
 
-Only changed files are included in a commit.
+- Open the existing local clone if it is already on your device.
+- If the personal GitHub repository exists but the device has no local clone, clone your **existing personal repository**.
+- Do not create another repository from the public course template.
 
-## Review Before You Commit
+## Save, Commit, and Push
 
-Run:
+A useful model is:
 
-```bash
-git status
-```
+> **Edit → Save → Commit → Push**
 
-Expected student-editable files are:
+- **Save** writes your current edits to the device.
+- **Commit** records selected changes in local Git history.
+- **Push** sends those commits to your personal GitHub repository.
 
-- `design/hilow_game.pseudo`
-- `hilow_game_sdw.md` if you use it
-- `src/hilow_game.py` if you complete optional practice
+The root README identifies the student-editable files and provides the current tested command sequence.
 
-If a README, SRS, SDD, Draw.io file, test, or `.github` file appears unexpectedly, determine why before committing it.
+## Keep Your Personal Repository Private
 
-## Assignment Checks Run After a Push
+The supported setup workflow creates your assignment repository as **private**.
 
-Your personal repository runs Assignment Checks when you push.
+Keep graded assignment work private unless the course explicitly directs you to share it.
 
-While you are still working, a red X may simply mean the graded pseudocode still contains starter TODO prompts or has not changed from the starter state.
+Do not post a completed pseudocode solution in public Issues or Discussions.
 
-A green check confirms basic repository and file-state conditions. It does not grade the pseudocode.
+## Working on More Than One Device
 
-## Existing Repository on Another Computer
+Using one device for an assignment is the simplest and safest approach.
 
-If your personal repository already exists on GitHub but is not on the current computer, clone the existing repository instead of creating a new one:
+If you must switch devices:
 
-```bash
-cd ~/Repos
-gh repo clone "$(gh api user --jq .login)/it140-m4-assignment"
-cd it140-m4-assignment
-git status
-```
+1. Save, commit, and push current work before leaving the first device.
+2. Use the same personal repository on the second device.
+3. Synchronize from GitHub before editing.
+4. If Git reports a conflict, diverged history, or inability to fast-forward, stop and get help before changing more files.
 
-## Repository Already Exists
+Do not try random merge, reset, rebase, or force-push commands.
 
-If a setup command says the repository or local folder already exists, do not repeatedly rerun the creation command.
+## GitHub Actions After a Push
 
-Check whether the existing repository contains work you need to keep.
+Each push can run:
 
-The root README includes restore and restart procedures for different situations.
+> **IT 140 Checks → Assignment artifact check**
 
-## Protect Good Work Before Recovery
+The check reviews basic repository/file conditions and provides formative feedback.
 
-Before deleting, renaming, resetting, or recreating anything:
+A green check is **not a grade** and **does not submit the assignment**.
 
-- save open files;
-- commit and push good work when possible; or
-- make a backup copy of the local folder.
+See [[Testing and Debugging]].
 
-Prefer recovery that preserves work over starting over.
+## GitHub Is Not the Submission System
 
-## GitHub Is Not D2L Submission
+A successful push backs up your work and can start automated checks.
 
-Pushing `hilow_game.pseudo` to GitHub does not submit the assignment.
+The assignment is submitted separately through D2L Brightspace.
 
-After your design is complete, return to D2L Brightspace and upload the required `.pseudo` file according to the current Module Four assignment instructions.
+Before submitting:
 
-Return to [[Home]] or continue to [[Assignment Problems and Support]].
+1. Save the graded pseudocode.
+2. Follow the root README's commit and push workflow.
+3. Review the latest Assignment artifact check.
+4. Upload the graded file identified by the current Guidelines and Rubric.
+
+## Recovery and Existing Repository Problems
+
+If a personal repository or local folder already exists, or if the local copy is damaged, use the recovery section in the current root README.
+
+Preserve existing work whenever possible. If you are unsure which copy contains the newest work, stop before deleting or renaming anything and ask for help.
+
+See [[Assignment Problems and Support]].

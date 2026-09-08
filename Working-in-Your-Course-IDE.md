@@ -1,126 +1,116 @@
 # Working in Your Course IDE
 
-The Module Four Assignment uses several file types in VS Code. Each supports a different part of the workflow.
+Module Four uses VS Code to work with Markdown, pseudocode, and optional Python/test files.
 
-The Codio Virtual Desktop (CVD) is the IT 140 reference environment. A supported local computer configured through the Module One Setup Tasks can also be used.
+> This page explains the tools. Use the top-level repository README for the current step-by-step workflow and commands.
 
-## Open the Assignment Folder
+Repository README:
 
-Open the repository folder in VS Code:
+https://github.com/GC-STEM/it140-m4-assignment
 
-```text
-~/Repos/it140-m4-assignment
-```
+## Work in the Local Clone of Your Personal Repository
 
-The Explorer should show `it140-m4-assignment` as the top-level folder. Opening the whole repository lets relative links, Git integration, and terminal commands work as intended.
+The public `GC-STEM/it140-m4-assignment` repository is the course template.
 
-## Markdown Files (`.md`)
+The root README tells you how to create a **personal private GitHub repository** and local clone. Open the local clone of your personal repository in VS Code, normally:
 
-README, SRS, SDD, and SDW files use Markdown.
+`~/Repos/it140-m4-assignment`
 
-To read a Markdown file in a formatted view:
+Do not edit the public course template. Do not use GitHub's **Fork** or **Use this template** buttons.
 
-1. Right-click the file in the Explorer.
-2. Choose **Open Preview** or **Open Preview to the Side**.
+See [[Git and GitHub During the Assignment]].
 
-Opening instructions to the side is useful while working in another file.
+## Open the Whole Repository Folder
 
-Most Markdown files are course-provided. `hilow_game_sdw.md` is the optional Markdown file intended for student working notes.
+Open the complete `it140-m4-assignment` folder in VS Code so the Explorer shows the repository structure and VS Code can apply the repository's workspace settings and extension recommendations.
 
-## Pseudocode File (`.pseudo`)
+Important files include:
 
-`design/hilow_game.pseudo` is the **graded Module Four deliverable**.
+- `hilow_game_sdw.md` — optional working notes
+- `analysis/` — requirements and Analyze guidance
+- `design/hilow_game.pseudo` — graded pseudocode
+- `src/hilow_game.py` — optional Python practice
+- `tests/` — optional testing practice
 
-Open it in the regular text editor. Replace the starter TODO prompts with your own design.
+## Workspace Trust and Restricted Mode
 
-Use indentation consistently so a reader can see which statements belong inside decisions and loops.
+If you completed Module One setup, your course `Repos` folder should normally already be trusted.
 
-A useful workflow is:
+If VS Code opens the repository in **Restricted Mode**:
 
-1. open `design/README.md` in Preview to the side;
-2. open `hilow_game.pseudo` in the main editor;
-3. work on one requirement group at a time; and
-4. save frequently.
+1. Follow the Workspace Trust directions in the current root README.
+2. Trust the course `Repos` folder rather than only this one assignment folder.
+3. Confirm that Restricted Mode is no longer active before relying on course extensions or workspace settings.
 
-## Draw.io File (`.drawio`)
+## Windows: Use Git Bash for README Bash Blocks
 
-`design/hilow_game.drawio` is course-provided reference material.
+On Windows, run root-README command blocks labeled `bash` in **Git Bash**, not PowerShell or Command Prompt.
 
-It is **not** a graded Module Four deliverable. Do not edit or submit it unless current course instructions explicitly tell you otherwise.
+The exact commands remain in the root README so the same tested workflow can be used across the supported environments.
 
-## VS Code Explorer
+## Pseudocode
 
-The Explorer shows the simplified SDLC folders:
+The graded file is:
 
-```text
-analysis/
-design/
-src/
-tests/
-```
+`design/hilow_game.pseudo`
 
-For the required Module Four assignment, your graded work is in `design/`.
+The course pseudocode extension provides syntax highlighting so sequence, branching, and loop structure are easier to read.
 
-## Source Control
+Pseudocode is a design representation, not executable Python. Follow the current Design README, Guidelines and Rubric, and sample output rather than trying to run the `.pseudo` file.
 
-VS Code Source Control provides a graphical way to use Git.
+## Markdown and Reference Documents
 
-A common save-to-GitHub workflow is:
+The repository uses Markdown for README files, the SDW, and technical documents.
 
-1. select the **Source Control** icon;
-2. review changed files;
-3. stage only the student files you intended to change;
-4. enter a short commit message;
-5. commit; and
-6. Sync/Push to GitHub.
+Use Markdown Preview when you want a formatted reading view. Side-by-side views can help you compare the assignment requirements, your working notes, and your pseudocode.
 
-Before committing, ask:
+## Optional Python Practice
 
-> "Did I accidentally edit a course-provided file?"
+After the graded pseudocode is complete, you may continue into optional Construct and Test practice using:
 
-If so, restore it before pushing.
+`src/hilow_game.py`
 
-## Integrated Terminal
+The optional Python file is not the graded Module Four deliverable.
 
-Use **Terminal > New Terminal** when repository instructions ask you to run a command.
+## Recommended Extensions
 
-Common uses include:
+The repository includes `.vscode/extensions.json` recommendations for course-supported tools such as:
 
-- checking Git status;
-- committing/pushing work;
-- running the optional Python program; and
-- running the optional test file.
+- Pseudocode support
+- Markdown tools
+- Pylance and Python support
+- Ruff
+- Python Debugger and Python Environments
+- Code Spell Checker
 
-Windows users should use PowerShell or Git Bash rather than Command Prompt when following the repository shell commands.
+If expected extensions appear unavailable, first verify Workspace Trust and your Module One course IDE setup.
 
-## Optional Python File (`.py`)
+## Integrated Terminal and Source Control
 
-Only edit `src/hilow_game.py` after the graded pseudocode is complete if you choose the optional construction practice.
+The root README provides the supported Git workflow for saving progress and synchronizing your personal repository.
 
-The starter includes `main()` and a main guard as scaffolding. Functions are taught later in the course; you do not need to master them for this optional exercise.
+A useful distinction is:
 
-Run the optional program from the repository root:
+> **Save** updates the file on your current device.  
+> **Commit** records selected changes in local Git history.  
+> **Push** sends committed changes to your personal GitHub repository.
 
-```bash
-python3 src/hilow_game.py
-```
+## GitHub Actions Is Separate from VS Code
 
-## Problems Panel and Error Indicators
+After you push changes, GitHub runs **IT 140 Checks** online.
 
-During optional Python practice, VS Code may underline syntax problems or show them in the **Problems** panel.
+For Module Four, the student-facing check is:
 
-Treat these indicators as clues. Read the message, correct one problem, and run again.
+> **Assignment artifact check**
 
-## GitHub Actions Are Separate From VS Code
+You review it in the **Actions** tab of your personal GitHub repository. It is separate from VS Code's editor warnings and optional Python test output.
 
-After a push, GitHub runs Assignment Checks in your personal repository. VS Code does not automatically submit anything to D2L.
+See [[Testing and Debugging]].
 
-Remember:
+## If the IDE Is Not Working
 
-> **VS Code = development environment**
->
-> **GitHub = repository and backup**
->
-> **D2L Brightspace = assignment submission, grading, and instructor feedback**
+If Python, Git, GitHub CLI, VS Code, or course extensions are missing or broken across course repositories, return to Module One setup support:
 
-Return to [[Home]] or continue to [[Testing and Debugging]].
+https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
+
+For a problem specific to this repository, see [[Assignment Problems and Support]].

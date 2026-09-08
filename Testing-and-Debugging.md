@@ -1,115 +1,90 @@
 # Testing and Debugging
 
-Testing ideas are useful in Module Four even though Python construction and testing are optional.
+Module Four is primarily a **pseudocode design assignment**. The graded file is:
 
-You can first **trace the pseudocode by hand**, then use manual and automated tests if you complete the optional Python practice.
+`design/hilow_game.pseudo`
 
-## Design Verification Comes First
+Testing the design means checking whether the planned sequence, decisions, validation, and loops match the current assignment requirements and sample behavior.
 
-Before writing Python, choose a required behavior and trace your pseudocode.
+> Use the repository README and Design README for required steps. This page explains manual design review, the GitHub Actions artifact check, and optional Python testing.
 
-Useful cases include:
+## Trace the Pseudocode by Hand
 
-- invalid bounds followed by valid bounds;
-- an out-of-range guess followed by a valid guess;
-- a too-low valid guess;
-- a too-high valid guess; and
-- a correct guess that ends the game.
+Use sample scenarios to follow your pseudocode from beginning to end.
 
-Follow each statement, branch, and loop literally.
+Ask questions such as:
 
-If the design does not describe what should happen, correct the pseudocode before coding.
+- Are the lower and upper bounds obtained in the correct order?
+- Does validation repeat when the bounds are invalid?
+- Does the guessing loop continue while the game is not finished?
+- Does each guess lead to the correct decision branch?
+- Does the program stop at the correct time?
 
-## Manual Testing of the Optional Program
+Compare your design with the current Guidelines and Rubric and official sample output.
 
-If you complete `src/hilow_game.py`, run it from the repository root:
+## GitHub Actions: Assignment Artifact Check
 
-```bash
-python3 src/hilow_game.py
-```
+Each push to your personal repository runs **IT 140 Checks**.
 
-Use several runs because the target number is random.
+The student-facing Module Four job is:
 
-Compare the program with:
+> **Assignment artifact check**
 
-1. the official Guidelines and Rubric;
-2. the Higher/Lower Game Sample Output;
-3. the SRS; and
-4. your pseudocode.
+The check can verify basic repository/file conditions such as whether required course files remain present and whether the graded pseudocode has moved beyond its starter state while retaining expected basic structure.
 
-## Optional Automated Practice Tests
+To review feedback:
 
-The repository includes `tests/test_hilow_game.py`.
+1. Open your personal `it140-m4-assignment` repository on GitHub.
+2. Select **Actions**.
+3. Open the most recent **IT 140 Checks** run.
+4. Open **Assignment artifact check**.
 
-Run:
+### What a Green Check Means
 
-```bash
-python3 tests/test_hilow_game.py
-```
+A green result means the automated checks passed for the repository state they inspect.
 
-The test code uses controlled input and a controlled target number to make selected paths repeatable.
+It does **not** mean the pseudocode satisfies every rubric criterion, contains correct logic for every path, or has been submitted for grading.
 
-You are not expected to understand or modify all of the testing code yet.
+Manual requirement-based review is still required.
 
-The tests are **optional practice** and are not part of the graded Module Four submission.
+## Optional Python Construction and Testing
 
-## What PASS Means
+After the graded pseudocode is complete, you may optionally translate your design into:
 
-A passing optional test means the Python implementation satisfied the specific behavior checked by that test.
+`src/hilow_game.py`
 
-It does not mean:
+Optional construction can help you discover missing or unclear design steps.
 
-- the pseudocode automatically earns full rubric credit;
-- every possible behavior was tested; or
-- the assignment was submitted.
+If the Python program is difficult to implement because the pseudocode is unclear, return to the design rather than adding unexplained logic only in the code.
 
-## When a Test Fails
+Optional tests can help you compare program behavior with expected scenarios, but they do not change the one-file graded Module Four submission.
 
-Do not immediately change random code until the test turns green.
+## Debugging the Design
 
-Instead compare, in order:
+If a hand trace or optional program produces the wrong planned result:
 
-1. **Requirement:** What should happen?
-2. **Pseudocode:** What did you design?
-3. **Python:** What did you implement?
-4. **Observed behavior:** What actually happened?
+1. Identify the requirement or sample behavior involved.
+2. Follow the pseudocode one step at a time.
+3. Locate the first point where the planned path differs from the requirement.
+4. Correct one design problem at a time.
+5. Trace the scenario again.
 
-Find the first disagreement.
+## If the Automated Check Appears Broken
 
-## Debug One Problem at a Time
+If the check reports a problem caused by your editable file, use the feedback to revise it.
 
-A useful cycle is:
+If the workflow appears unable to run because of a missing provided file, GitHub Actions configuration problem, or another technical course-repository issue, report it through GitHub Issues.
 
-> **Test → Find the first mismatch → Correct → Retest**
+See [[Assignment Problems and Support]].
 
-If the pseudocode is wrong, revise the graded design first. Then update the optional code to match it.
+## Before Submitting
 
-If the code is wrong but the pseudocode is correct, keep the design and correct the implementation.
+Before submitting the graded pseudocode:
 
-## Common Loop Problems
+1. Review it against the current Guidelines and Rubric.
+2. Trace important sample paths by hand.
+3. Follow the root README's save/commit/push workflow.
+4. Review the latest Assignment artifact check.
+5. Submit the required pseudocode file in D2L Brightspace.
 
-When repeated behavior is wrong, check:
-
-- Is the loop condition the one you intended?
-- Can something inside the loop change the condition?
-- Is new input obtained when the player needs another attempt?
-- Does an incorrect guess continue the game?
-- Does a correct guess allow the guessing loop to stop?
-- Is validation occurring at the right point?
-
-## Do Not Modify Provided Tests to Hide a Problem
-
-The provided tests are course-managed practice tools.
-
-If a test exposes a mismatch, correct the design or optional program as appropriate. Editing the test merely to remove the failure defeats the purpose of testing.
-
-## Assignment Checks vs. Optional Python Tests
-
-These are different tools:
-
-- **Assignment Checks** verify repository integrity and basic completion state of the graded pseudocode.
-- **Optional Python tests** exercise selected behaviors in the optional program.
-
-A student does not need to complete the optional Python program to receive a green Assignment Check.
-
-Return to [[Home]] or continue to [[Git and GitHub During the Assignment]].
+GitHub Actions feedback is formative. Brightspace is the submission and grading system.
