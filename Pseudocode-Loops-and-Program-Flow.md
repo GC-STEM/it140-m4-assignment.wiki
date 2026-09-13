@@ -34,9 +34,9 @@ A reader should be able to follow the algorithm from start to end.
 
 Before adding branches or loops, ask:
 
-- What information must exist before the next step?
-- Which steps must happen only after input is valid?
-- Which step produces information used later?
+* What information must exist before the next step?
+* Which steps must happen only after input is valid?
+* Which step produces information used later?
 
 Ordering matters because a program cannot correctly use information it has not obtained yet.
 
@@ -64,9 +64,9 @@ After a guess satisfies the range requirement, the game still needs to determine
 
 The assignment requires three possible outcomes:
 
-- too low;
-- too high; or
-- correct.
+* too low;
+* too high; or
+* correct.
 
 That comparison serves a different purpose from input validation.
 
@@ -122,13 +122,13 @@ Consistent indentation is especially useful when a loop contains a branch or val
 
 Useful pseudocode keywords may include:
 
-- `START` / `END`
-- `INPUT`
-- `OUTPUT`
-- `SET` or `LET`
-- `IF` / `ELSE`
-- `WHILE`
-- `REPEAT` / `UNTIL`
+* `START` / `END`
+* `INPUT`
+* `OUTPUT`
+* `SET` or `LET`
+* `IF` / `ELSE`
+* `WHILE`
+* `REPEAT` / `UNTIL`
 
 There is no single universal pseudocode syntax. The goal is to communicate the algorithm clearly and consistently.
 
@@ -146,23 +146,23 @@ Choose one required behavior and:
 
 Useful Module Four traces include:
 
-- invalid bounds followed by valid bounds;
-- an out-of-range guess followed by a valid guess;
-- a valid incorrect guess followed by another guess; and
-- a correct guess that ends the game.
+* invalid bounds followed by valid bounds;
+* an out-of-range guess followed by a valid guess;
+* a valid incorrect guess followed by another guess; and
+* a correct guess that ends the game.
 
 ## Common Design Problems to Look For
 
 Without giving away the solution, common structural problems include:
 
-- checking a value before it has been obtained;
-- generating or using game data before required validation is complete;
-- failing to obtain new input inside a validation loop;
-- treating an out-of-range guess as a normal game guess;
-- omitting one of the three valid-guess outcomes;
-- letting an incorrect guess end the game;
-- allowing a correct guess to continue the guessing loop; or
-- using indentation that makes branch/loop membership unclear.
+* checking a value before it has been obtained;
+* generating or using game data before required validation is complete;
+* failing to obtain new input inside a validation loop;
+* treating an out-of-range guess as a normal game guess;
+* omitting one of the three valid-guess outcomes;
+* letting an incorrect guess end the game;
+* allowing a correct guess to continue the guessing loop; or
+* using indentation that makes branch/loop membership unclear.
 
 ## Keep Python Separate From Pseudocode
 

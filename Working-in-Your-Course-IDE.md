@@ -26,11 +26,11 @@ Open the complete `it140-m4-assignment` folder in VS Code so the Explorer shows 
 
 Important files include:
 
-- `hilow_game_sdw.md` — optional working notes
-- `analysis/` — requirements and Analyze guidance
-- `design/hilow_game.pseudo` — graded pseudocode
-- `src/hilow_game.py` — optional Python practice
-- `tests/` — optional testing practice
+* `hilow_game_sdw.md` — optional working notes
+* `analysis/` — requirements and Analyze guidance
+* `design/hilow_game.pseudo` — graded pseudocode
+* `src/hilow_game.py` — optional Python practice
+* `tests/` — optional testing practice
 
 ## Workspace Trust and Restricted Mode
 
@@ -76,12 +76,12 @@ The optional Python file is not the graded Module Four deliverable.
 
 The repository includes `.vscode/extensions.json` recommendations for course-supported tools such as:
 
-- Pseudocode support
-- Markdown tools
-- Pylance and Python support
-- Ruff
-- Python Debugger and Python Environments
-- Code Spell Checker
+* Pseudocode support
+* Markdown tools
+* Pylance and Python support
+* Ruff
+* Python Debugger and Python Environments
+* Code Spell Checker
 
 If expected extensions appear unavailable, first verify Workspace Trust and your Module One course IDE setup.
 

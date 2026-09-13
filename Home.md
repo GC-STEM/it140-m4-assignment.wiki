@@ -24,13 +24,13 @@ The optional phases help you connect design to Python implementation, but they d
 
 The assignment has one graded design deliverable:
 
-- `design/hilow_game.pseudo` — Higher/Lower Game pseudocode
+* `design/hilow_game.pseudo` — Higher/Lower Game pseudocode
 
 The official rubric evaluates:
 
-- **Logical Steps — 35%**
-- **Input/Output — 30%**
-- **Program Flow — 35%**
+* **Logical Steps — 35%**
+* **Input/Output — 30%**
+* **Program Flow — 35%**
 
 The course-provided `design/hilow_game.drawio` file is not a Module Four submission.
 
@@ -46,14 +46,14 @@ The course-provided `design/hilow_game.drawio` file is not a Module Four submiss
 
 ## Wiki Pages
 
-- [[Understanding the SDLC]] — See how Analyze, Design, Construct, and Test fit together in this assignment.
-- [[Understanding the Assignment Documents]] — Learn the purpose of the Guidelines and Rubric, Sample Output, SRS, SDD, SDW, starter files, and tests.
-- [[Pseudocode, Loops, and Program Flow|Pseudocode-Loops-and-Program-Flow]] — Review sequence, validation, branching, repetition, and stopping conditions without receiving a completed assignment solution.
-- [[Working in Your Course IDE]] — Work with Markdown, pseudocode, and optional Python files in VS Code.
-- [[Testing and Debugging]] — Trace designs and test the optional Python implementation.
-- [[Git and GitHub During the Assignment]] — Save and back up your work safely.
-- [[Assignment Problems and Support]] — Choose the right place to ask a question or report a technical problem.
-- [[Sources, Citations, and AI Use|Sources-Citations-and-AI-Use]] — Keep track of outside help and follow the current assignment AI guidance.
+* [[Understanding the SDLC]] — See how Analyze, Design, Construct, and Test fit together in this assignment.
+* [[Understanding the Assignment Documents]] — Learn the purpose of the Guidelines and Rubric, Sample Output, SRS, SDD, SDW, starter files, and tests.
+* [[Pseudocode, Loops, and Program Flow|Pseudocode-Loops-and-Program-Flow]] — Review sequence, validation, branching, repetition, and stopping conditions without receiving a completed assignment solution.
+* [[Working in Your Course IDE]] — Work with Markdown, pseudocode, and optional Python files in VS Code.
+* [[Testing and Debugging]] — Trace designs and test the optional Python implementation.
+* [[Git and GitHub During the Assignment]] — Save and back up your work safely.
+* [[Assignment Problems and Support]] — Choose the right place to ask a question or report a technical problem.
+* [[Sources, Citations, and AI Use|Sources-Citations-and-AI-Use]] — Keep track of outside help and follow the current assignment AI guidance.
 
 ## A Good Rule for This Repository
 

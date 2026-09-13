@@ -14,11 +14,11 @@ Use sample scenarios to follow your pseudocode from beginning to end.
 
 Ask questions such as:
 
-- Are the lower and upper bounds obtained in the correct order?
-- Does validation repeat when the bounds are invalid?
-- Does the guessing loop continue while the game is not finished?
-- Does each guess lead to the correct decision branch?
-- Does the program stop at the correct time?
+* Are the lower and upper bounds obtained in the correct order?
+* Does validation repeat when the bounds are invalid?
+* Does the guessing loop continue while the game is not finished?
+* Does each guess lead to the correct decision branch?
+* Does the program stop at the correct time?
 
 Compare your design with the current Guidelines and Rubric and official sample output.
 

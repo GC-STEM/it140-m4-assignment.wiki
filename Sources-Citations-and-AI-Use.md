@@ -20,11 +20,11 @@ It is easier to acknowledge assistance if you record it when you use it.
 
 Keep brief notes about:
 
-- sources you consulted;
-- examples you adapted;
-- people who provided substantive help;
-- AI tools or IDE-generated assistance you used; and
-- what the assistance contributed.
+* sources you consulted;
+* examples you adapted;
+* people who provided substantive help;
+* AI tools or IDE-generated assistance you used; and
+* what the assistance contributed.
 
 The optional SDW can be used for temporary notes, but follow the official assignment instructions for any acknowledgement that must appear in submitted work.
 
@@ -34,10 +34,10 @@ The learning goal is to design the Higher/Lower Game yourself.
 
 If you use a tool or source for help, favor support that helps you understand concepts such as:
 
-- how validation works;
-- how loops stop;
-- how decision branches differ; or
-- how to trace pseudocode.
+* how validation works;
+* how loops stop;
+* how decision branches differ; or
+* how to trace pseudocode.
 
 Avoid treating a generated completed pseudocode solution as a substitute for the reasoning the assignment asks you to practice.
 

@@ -22,10 +22,10 @@ Only one file is the graded assignment submission.
 
 The current Module Four Assignment Guidelines and Rubric in D2L Brightspace is the official source for:
 
-- assignment requirements;
-- grading criteria;
-- submission requirements; and
-- AI-use expectations.
+* assignment requirements;
+* grading criteria;
+* submission requirements; and
+* AI-use expectations.
 
 If repository or Wiki wording conflicts with it, follow the current Guidelines and Rubric and contact your instructor when needed.
 
@@ -35,11 +35,11 @@ The Sample Output shows examples of what a working game does.
 
 Use it to ask:
 
-- what input occurred;
-- what output followed;
-- what decision must have been made;
-- what repeated; and
-- what caused the game to continue or stop.
+* what input occurred;
+* what output followed;
+* what decision must have been made;
+* what repeated; and
+* what caused the game to continue or stop.
 
 Sample output is not pseudocode. You should not copy console text and treat it as the algorithm.
 
@@ -49,10 +49,10 @@ The Software Requirements Specification (SRS) reorganizes the assignment require
 
 Use it during Analyze to identify:
 
-- functional requirements;
-- design constraints;
-- behavior verification cases; and
-- features that are not required.
+* functional requirements;
+* design constraints;
+* behavior verification cases; and
+* features that are not required.
 
 The SRS does not replace the official assignment.
 
@@ -62,12 +62,12 @@ The Software Development Worksheet (SDW) is optional student-editable working sp
 
 It uses prompts to help you:
 
-- describe the problem in your own words;
-- identify inputs and outputs;
-- separate validation from game decisions;
-- identify repeated behavior;
-- plan the algorithm; and
-- trace requirements to the graded pseudocode.
+* describe the problem in your own words;
+* identify inputs and outputs;
+* separate validation from game decisions;
+* identify repeated behavior;
+* plan the algorithm; and
+* trace requirements to the graded pseudocode.
 
 The SDW is not submitted unless your instructor specifically requests it.
 
@@ -77,11 +77,11 @@ The Software Design Document (SDD) explains design concerns without supplying co
 
 It helps you review:
 
-- the major solution components;
-- validation;
-- decision branching;
-- loops and stopping conditions; and
-- requirements traceability.
+* the major solution components;
+* validation;
+* decision branching;
+* loops and stopping conditions; and
+* requirements traceability.
 
 The SDD is course-provided reference material. Do not submit it.
 
@@ -97,9 +97,9 @@ Module Four does **not** require a flowchart submission. Do not edit the Draw.io
 
 The rubric evaluates whether it:
 
-- logically outlines the required program;
-- identifies required inputs and outputs; and
-- uses decision branching and loops to control program flow.
+* logically outlines the required program;
+* identifies required inputs and outputs; and
+* uses decision branching and loops to control program flow.
 
 This is where your graded design work belongs.
 

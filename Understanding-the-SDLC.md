@@ -18,12 +18,12 @@ Analyze focuses on **requirements**, not implementation.
 
 For the Higher/Lower Game, this means understanding behaviors such as:
 
-- obtaining lower and upper bounds;
-- validating the relationship between those bounds;
-- generating the target number;
-- obtaining and validating guesses;
-- distinguishing too-low, too-high, and correct guesses; and
-- continuing until the correct guess.
+* obtaining lower and upper bounds;
+* validating the relationship between those bounds;
+* generating the target number;
+* obtaining and validating guesses;
+* distinguishing too-low, too-high, and correct guesses; and
+* continuing until the correct guess.
 
 The official Guidelines and Rubric is the authority. The repository SRS reorganizes those requirements so you can review them systematically.
 
@@ -33,11 +33,11 @@ During Analyze, avoid jumping immediately to finished pseudocode or Python.
 
 First be able to explain:
 
-- what information is needed;
-- what makes input valid;
-- what decisions the program must make;
-- what work repeats; and
-- what causes repetition to stop.
+* what information is needed;
+* what makes input valid;
+* what decisions the program must make;
+* what work repeats; and
+* what causes repetition to stop.
 
 ## Design — How Should the Solution Work?
 
@@ -45,18 +45,18 @@ Design turns requirements into a planned algorithm.
 
 In Module Four, the graded design is:
 
-- `design/hilow_game.pseudo`
+* `design/hilow_game.pseudo`
 
 Pseudocode should be detailed enough that another programmer could follow the logic, while remaining independent of exact Python syntax.
 
 A strong design makes clear:
 
-- sequence;
-- input and output;
-- validation;
-- decision branching;
-- loops; and
-- stopping conditions.
+* sequence;
+* input and output;
+* validation;
+* decision branching;
+* loops; and
+* stopping conditions.
 
 ### Design Can Be Tested Before Code Exists
 
@@ -94,11 +94,11 @@ Testing compares actual behavior with expected behavior.
 
 For the optional Higher/Lower Game implementation, useful checks include:
 
-- valid and invalid bounds;
-- guesses outside the selected range;
-- too-low and too-high valid guesses;
-- a correct guess; and
-- several guesses before success.
+* valid and invalid bounds;
+* guesses outside the selected range;
+* too-low and too-high valid guesses;
+* a correct guess; and
+* several guesses before success.
 
 Testing is iterative:
 
@@ -110,9 +110,9 @@ Software development is not always one-way.
 
 You may discover during:
 
-- **Design** that a requirement was misunderstood → return to Analyze.
-- **Construct** that the design is incomplete → return to Design.
-- **Test** that code and design disagree → correct the appropriate earlier artifact.
+* **Design** that a requirement was misunderstood → return to Analyze.
+* **Construct** that the design is incomplete → return to Design.
+* **Test** that code and design disagree → correct the appropriate earlier artifact.
 
 Returning to an earlier phase is part of incremental development.
 
@@ -130,12 +130,12 @@ You do not need an enterprise traceability system. The SRS, SDD, and SDW simply 
 
 The optional Software Development Worksheet helps you:
 
-- explain requirements in your own words;
-- separate inputs, outputs, validation, decisions, and loops;
-- identify stopping conditions;
-- plan before writing detailed pseudocode;
-- map requirements to your design; and
-- trace behavior through the design.
+* explain requirements in your own words;
+* separate inputs, outputs, validation, decisions, and loops;
+* identify stopping conditions;
+* plan before writing detailed pseudocode;
+* map requirements to your design; and
+* trace behavior through the design.
 
 The SDW is not the graded design itself.
 
