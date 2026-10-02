@@ -26,7 +26,7 @@ Open the complete `it140-m4-assignment` folder in VS Code so the Explorer shows 
 
 Important files include:
 
-* `hilow_game_sdw.md` — optional working notes
+* `4-3_worksheet.md` — optional working notes
 * `analysis/` — requirements and Analyze guidance
 * `design/hilow_game.pseudo` — graded pseudocode
 * `src/hilow_game.py` — optional Python practice
@@ -91,8 +91,8 @@ The root README provides the supported Git workflow for saving progress and sync
 
 A useful distinction is:
 
-> **Save** updates the file on your current device.  
-> **Commit** records selected changes in local Git history.  
+> **Save** updates the file on your current device.
+> **Commit** records selected changes in local Git history.
 > **Push** sends committed changes to your personal GitHub repository.
 
 ## GitHub Actions Is Separate from VS Code

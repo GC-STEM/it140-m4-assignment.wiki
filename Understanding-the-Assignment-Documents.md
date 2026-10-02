@@ -10,9 +10,9 @@ Only one file is the graded assignment submission.
 | --- | --- | :---: | :---: |
 | Module Four Guidelines and Rubric | Official assignment requirements and grading criteria | No | No |
 | Higher/Lower Game Sample Output | Official examples of expected behavior | No | No |
-| `analysis/hilow_game_srs.md` | Organizes requirements for analysis | No | No |
-| `hilow_game_sdw.md` | Optional working notes | Yes | No |
-| `design/hilow_game_sdd.md` | Design guidance and traceability | No | No |
+| `analysis/4-3_requirements.md` | Organizes requirements for analysis | No | No |
+| `4-3_worksheet.md` | Optional working notes | Yes | No |
+| `design/4-3_design.md` | Design guidance and traceability | No | No |
 | `design/hilow_game.drawio` | Course-provided reference artifact | No | No |
 | `design/hilow_game.pseudo` | **Graded pseudocode design** | **Yes** | **Yes** |
 | `src/hilow_game.py` | Optional Python construction practice | Optional | No |
